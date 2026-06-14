@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORM PROJECT</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="logo">FORM PROJECT</h1>
+
+      <!-- Tabs -->
+      <div class="tabs">
+        <button onclick="showForm('signup')" id="signupTab" class="active">
+          Signup
+        </button>
+        <button onclick="showForm('login')" id="loginTab">Login</button>
+      </div>
+
+      <!-- Toast -->
+      <div id="toast"></div>
+
+      <!-- Signup Form -->
+      <form id="signupForm" class="form activeForm">
+        <input type="text" id="name" placeholder="Name" />
+        <input type="email" id="email" placeholder="Email" />
+        <input type="password" id="password" placeholder="Password" />
+        <input
+          type="password"
+          id="confirmPassword"
+          placeholder="Confirm Password"
+        />
+        <input type="text" id="address" placeholder="Address" />
+        <input type="text" id="contact" placeholder="Contact No" />
+        <button type="submit">Create Account</button>
+      </form>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="form">
+        <input type="email" id="loginEmail" placeholder="Email" />
+        <input type="password" id="loginPassword" placeholder="Password" />
+        <button type="submit">Login</button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

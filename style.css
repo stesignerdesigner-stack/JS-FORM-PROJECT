@@ -1,0 +1,80 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#000;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:350px;
+    padding:20px;
+    background:#141414;
+    border-radius:10px;
+    box-shadow:0 0 20px red;
+}
+
+.logo{
+    text-align:center;
+    color:red;
+    margin-bottom:10px;
+}
+
+.tabs{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+}
+
+.tabs button{
+    width:50%;
+    padding:10px;
+    border:none;
+    cursor:pointer;
+    background:#222;
+    color:white;
+}
+
+.tabs button.active{
+    background:red;
+}
+
+.form{
+    display:none;
+    flex-direction:column;
+}
+
+.form.activeForm{
+    display:flex;
+}
+
+input{
+    margin:5px 0;
+    padding:10px;
+    border:none;
+    outline:none;
+    border-radius:5px;
+}
+
+button[type="submit"]{
+    margin-top:10px;
+    padding:10px;
+    background:red;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+#toast{
+    position:fixed;
+    top:20px;
+    right:20px;
+    padding:10px 15px;
+    color:white;
+    border-radius:5px;
+    display:none;
+}
